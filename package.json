@@ -117,7 +117,7 @@
     "dompurify": "3.2.5",
     "downsample": "1.4.0",
     "echarts": "5.4.0",
-    "echarts-for-react": "3.0.2",
+    "echarts-for-react": "3.1.0",
     "esbuild": "0.25.3",
     "flattie": "^1.1.1",
     "focus-trap": "^7.3.1",
